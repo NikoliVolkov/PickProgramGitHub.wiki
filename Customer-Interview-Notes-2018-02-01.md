@@ -9,14 +9,14 @@
 **Supervisor**
 1. Indicate when items were incorrect in an invoice
 1. Indicate when items not found were actually found, using 4 codes ("second look"):
-  + Part was correctly slotted.
-  + Part wasn’t slotted correctly, but nearby.
-  + Part wasn’t nearby but still available.
-  + Part not available at all.
+  1. Part was correctly slotted.
+  1. Part wasn’t slotted correctly, but nearby.
+  1. Part wasn’t nearby but still available.
+  1. Part not available at all.
 1. Dashboarding (supervisor only)  *Similar to IKEA*
-  + Show pickers offline, available, busy
-  + Show invoices new, in progress, complete
-  + Show performance by picker
+  1. Show pickers offline, available, busy
+  1. Show invoices new, in progress, complete
+  1. Show performance by picker
 
 **Contextual Inquiry.**
 Imagine a call center with 12 people.  A customer calls asking for parts and an invoice (aka pick ticket) is drawn up.  That document prints to my warehouse in multiple locations; there’re different printers for each dealership/type.  These groups are not coordinating with each other.
