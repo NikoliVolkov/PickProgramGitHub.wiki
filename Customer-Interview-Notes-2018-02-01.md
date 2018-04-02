@@ -21,7 +21,7 @@
 *   Show invoices new, in progress, complete
 *   Show performance by picker
 
-**Contextual Inquiry.**
+## Contextual Inquiry
 Imagine a call center with 12 people.  A customer calls asking for parts and an invoice (aka pick ticket) is drawn up.  That document prints to my warehouse in multiple locations; there’re different printers for each dealership/type.  These groups are not coordinating with each other.
 
 Some of my parts are upstairs, some are downstairs, some are even both!  Plus there are parts that aren't available here in the warehouse, those are off-site at the workshop where we actually work on the cars.
